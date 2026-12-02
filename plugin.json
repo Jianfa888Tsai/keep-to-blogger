@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "keep-to-blogger",
+  "displayName": "Keep to Blogger Drafts",
+  "version": "1.0.0",
+  "description": "Import Markdown, text, documents, PDFs, HTML, and other local files into Google Keep, and turn Keep notes into private draft posts on any user-defined Blogger.com blog.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my Keep to Blogger Drafts setup and list the Blogger blogs on my account",
+    "Preview and import a local Markdown or PDF file into Google Keep",
+    "Turn one of my Google Keep notes into a private draft post on my Blogger blog"
+  ],
+  "author": {
+    "name": "Jianfa Tsai",
+    "url": "https://github.com/Jianfa888Tsai"
+  },
+  "homepage": "https://github.com/Jianfa888Tsai/keep-to-blogger",
+  "repository": "https://github.com/Jianfa888Tsai/keep-to-blogger",
+  "license": "MIT",
+  "category": "Productivity",
+  "keywords": [
+    "google-keep",
+    "blogger",
+    "blogging",
+    "markdown",
+    "notes",
+    "drafts",
+    "mcp"
+  ]
+}

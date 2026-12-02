@@ -1,0 +1,56 @@
+[project]
+name = "keep-to-blogger-mcp"
+version = "1.0.0"
+description = "Unified MCP server for importing local files into Google Keep and turning Keep notes into private draft posts on any user-defined Blogger.com blog."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+authors = [
+    { name = "Jianfa Tsai" },
+]
+keywords = ["mcp", "google-keep", "blogger", "markdown", "notes", "drafts"]
+dependencies = [
+    "mcp>=2.0.0",
+    "gkeepapi>=0.16.0",
+    "gpsoauth>=1.1.0",
+    "keyring>=25.5.0",
+    "google-api-python-client>=2.150.0",
+    "google-auth>=2.35.0",
+    "google-auth-oauthlib>=1.2.1",
+    "google-auth-httplib2>=0.2.0",
+    "python-frontmatter>=1.1.0",
+    "pypdf>=5.0.0",
+    "python-docx>=1.1.2",
+    "python-pptx>=1.0.2",
+    "openpyxl>=3.1.5",
+    "striprtf>=0.0.26",
+    "beautifulsoup4>=4.12.3",
+    "markdown>=3.7",
+    "PyYAML>=6.0.2",
+    "python-dotenv>=1.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Jianfa888Tsai/keep-to-blogger"
+Repository = "https://github.com/Jianfa888Tsai/keep-to-blogger"
+Issues = "https://github.com/Jianfa888Tsai/keep-to-blogger/issues"
+
+[project.scripts]
+keep-to-blogger-mcp = "keep_to_blogger_mcp.server:main"
+keep-to-blogger-cli = "keep_to_blogger_mcp.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/keep_to_blogger_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
