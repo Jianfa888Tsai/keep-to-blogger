@@ -1,6 +1,6 @@
 # Keep to Blogger Drafts (`keep-to-blogger`)
 
-> **Disclaimer:** **Keep to Blogger Drafts** is an independent, open-source community plugin for Google Antigravity. It is **not affiliated with, sponsored by, or endorsed by Google**.
+> **Disclaimer:** **Keep to Blogger Drafts** is a free, non-commercial, independent open-source community plugin for Google Antigravity. It is **not affiliated with, sponsored by, or endorsed by Google or Alphabet**.
 
 Import local Markdown notes, plain text, documents, PDFs, HTML files, spreadsheets, and emails into **Google Keep**, and transform your Google Keep notes into **private draft blog posts** (`isDraft=True`) on **any Blogger.com or custom-domain Blogger blog** you own or author.
 

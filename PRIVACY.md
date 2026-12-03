@@ -5,6 +5,7 @@
 
 ## 1. Local-First Execution & Zero Developer Telemetry
 
+- This plugin is a **free, non-commercial open-source project** with no advertising, affiliate links, sponsorships, paid tiers, or data monetisation.
 - This plugin runs **100% locally** on your machine as a Model Context Protocol (MCP) stdio subprocess launched by Antigravity.
 - There are **no developer-operated backend servers, analytics, crash reporters, or telemetry collectors**. The plugin author never sees your files, notes, credentials, or blog posts.
 

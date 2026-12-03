@@ -1,10 +1,10 @@
-# Public Release & Marketplace Publishing Guide
+# Public Open-Source Release Guide
 
-This checklist covers **Path A (Immediate Public Distribution via GitHub + optional PyPI)** and notes the policy boundary for **Path B (Official Antigravity Marketplace)**.
+This checklist covers free, non-commercial open-source distribution via GitHub (plus optional PyPI packaging) and notes upstream Google API compliance boundaries.
 
 ---
 
-## Path A: Immediate Public Distribution via GitHub (+ Optional PyPI)
+## Public Distribution via GitHub (+ Optional PyPI)
 
 ### 0. Ensure Antigravity CLI (`agy`) Is Installed
 - macOS / Linux: `curl -fsSL https://antigravity.google/cli/install.sh | bash`
@@ -72,9 +72,7 @@ Remember to re-run `agy plugin validate --strict ./keep-to-blogger` before taggi
 
 ---
 
-## Path B: Official Antigravity Marketplace (`antigravity-plugins-partners`) Note
+## Upstream API & Non-Commercial Scope Note
 
-Google's curated Antigravity Marketplace requires strict API and security review:
-- **Keep API Compliance:** The `gkeepapi` / `gpsoauth` backend uses unofficial reverse-engineered Google endpoints and browser cookie exchange. Because of that, submit an **official-API-only edition** (local file parsers + `takeout_local` + `workspace_api` + official Blogger API v3) if applying for the curated `antigravity-plugins-partners` catalog, while keeping the full `gkeepapi` community edition on GitHub.
-- **OAuth Verification (if offering 1-click centralized OAuth):** Hosting a centralized OAuth app for `https://www.googleapis.com/auth/blogger` requires completing Google Cloud's **Sensitive Scope Verification** (verified domain, live Privacy Policy & Terms of Service, and OAuth consent demo video).
-- **Submission Form:** Check the latest partner intake requirements at `https://antigravity.google/docs/plugins` and `https://antigravity.google/docs/marketplace`.
+- **Local User-Owned Credentials Only:** This project is designed strictly for local, user-owned execution (`stdio` MCP server). Users supply their own Google Cloud Desktop OAuth credentials (`blogger_client_secret.json`) and local tokens; no centralised developer server or hosted OAuth app is operated.
+- **Official vs. Unofficial Keep Backends:** `takeout_local` (official Google Takeout export, read-only) and `workspace_api` (official Google Keep API v1 for Google Workspace) use official Google interfaces. `gkeepapi` uses unofficial consumer endpoints for personal convenience and is provided strictly as a free, optional open-source adapter.

@@ -185,3 +185,34 @@ def test_plugin_bundle_has_zero_personal_data_or_secrets() -> None:
             assert not pattern.search(content), (
                 f"Found potential {label} in {path}"
             )
+
+
+def test_plugin_bundle_has_zero_monetisation_or_promo_elements() -> None:
+    plugin_root = Path(__file__).resolve().parents[2]
+    this_file = Path(__file__).resolve()
+    funding_file = plugin_root / ".github" / "FUNDING.yml"
+    assert not funding_file.exists(), (
+        f"Remove {funding_file} so the repository carries no funding/sponsorship metadata."
+    )
+
+    non_commercial_patterns = [
+        ("GitHub Sponsors link", re.compile(r"github\.com/sponsors/", re.IGNORECASE)),
+        ("Tip/donation platform link", re.compile(r"(?:ko-fi\.com|buymeacoffee\.com|patreon\.com|opencollective\.com|paypal\.me)", re.IGNORECASE)),
+        ("Paid storefront link", re.compile(r"(?:gumroad\.com|lemonsqueezy\.com|paddle\.com|stripe\.com/pay)", re.IGNORECASE)),
+        ("External blog/channel promo link", re.compile(r"(?:curatedtech\.au|youtube\.com/@)", re.IGNORECASE)),
+        ("External badge tracker", re.compile(r"img\.shields\.io", re.IGNORECASE)),
+    ]
+    skip_dirs = {".git", ".venv", "__pycache__", ".pytest_cache", "dist", "build"}
+
+    for path in plugin_root.rglob("*"):
+        if any(part in skip_dirs for part in path.parts) or not path.is_file():
+            continue
+        if path.resolve() == this_file:
+            continue
+        if path.suffix.lower() in {".png", ".jpg", ".pyc", ".whl"}:
+            continue
+        content = path.read_text(encoding="utf-8", errors="replace")
+        for label, pattern in non_commercial_patterns:
+            assert not pattern.search(content), (
+                f"Found {label} in {path}"
+            )
