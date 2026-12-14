@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Keep to Blogger Drafts logo">
+  <!-- Transparent background with ~10% outer margin (safe content inside x=26..230, y=26..230) -->
+  <!-- Left card: Keep-style note -->
+  <g stroke="#0F172A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 54 C32 45.2 39.2 38 48 38 L108 38 L126 56 L126 164 C126 172.8 118.8 180 110 180 L48 180 C39.2 180 32 172.8 32 164 Z" fill="#F59E0B" />
+    <path d="M108 38 L108 56 L126 56 Z" fill="#FEF3C7" />
+    <line x1="50" y1="84" x2="106" y2="84" />
+    <line x1="50" y1="108" x2="106" y2="108" />
+    <line x1="50" y1="132" x2="88" y2="132" />
+    <circle cx="79" cy="156" r="6" fill="#0F172A" stroke="none" />
+  </g>
+
+  <!-- Right card: Blogger-style draft document -->
+  <g stroke="#0F172A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="130" y="76" width="94" height="142" rx="16" fill="#EA580C" />
+    <!-- Draft badge pill -->
+    <rect x="148" y="96" width="58" height="22" rx="11" fill="#FFF7ED" stroke-width="5" />
+    <line x1="160" y1="107" x2="194" y2="107" stroke="#0F172A" stroke-width="5" />
+    <!-- Draft content lines -->
+    <line x1="148" y1="142" x2="206" y2="142" stroke="#FFF7ED" />
+    <line x1="148" y1="166" x2="206" y2="166" stroke="#FFF7ED" />
+    <line x1="148" y1="190" x2="184" y2="190" stroke="#FFF7ED" />
+  </g>
+
+  <!-- Center bridge arrow badge -->
+  <g>
+    <circle cx="128" cy="128" r="28" fill="#2563EB" stroke="#FFFFFF" stroke-width="6" />
+    <path d="M114 128 L140 128 M131 118 L142 128 L131 138" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

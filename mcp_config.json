@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "keep_to_blogger": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "${PLUGIN_ROOT}/server",
+        "keep-to-blogger-mcp"
+      ],
+      "env": {
+        "UV_PROJECT_ENVIRONMENT": "${PLUGIN_DATA}/venv",
+        "KEEP_TO_BLOGGER_DATA_DIR": "${PLUGIN_DATA}",
+        "KEEP_BACKEND": "${KEEP_BACKEND}",
+        "GOOGLE_KEEP_EMAIL": "${GOOGLE_KEEP_EMAIL}",
+        "KEEP_TAKEOUT_DIR": "${KEEP_TAKEOUT_DIR}",
+        "KEEP_ALLOWED_DIRS": "${KEEP_ALLOWED_DIRS}",
+        "BLOGGER_DEFAULT_BLOG_URL": "${BLOGGER_DEFAULT_BLOG_URL}"
+      },
+      "variables": [
+        {
+          "name": "KEEP_BACKEND",
+          "title": "Google Keep Backend",
+          "description": "Enter gkeepapi (personal Gmail read/write), takeout_local (Google Takeout folder, read-only), or workspace_api (Workspace Keep API v1)."
+        },
+        {
+          "name": "GOOGLE_KEEP_EMAIL",
+          "title": "Google Keep Email",
+          "description": "Google account email for Google Keep, or enter 'none' if using takeout_local only."
+        },
+        {
+          "name": "KEEP_TAKEOUT_DIR",
+          "title": "Google Takeout Keep Folder",
+          "description": "Path to your extracted Google Takeout Keep folder, or enter 'none' if using gkeepapi or workspace_api.",
+          "link": "https://takeout.google.com/"
+        },
+        {
+          "name": "KEEP_ALLOWED_DIRS",
+          "title": "Allowed Import Folders",
+          "description": "Local folders permitted for file imports (e.g. ~/Documents; separate multiple paths with ':' on macOS/Linux or ';' on Windows)."
+        },
+        {
+          "name": "BLOGGER_DEFAULT_BLOG_URL",
+          "title": "Default Blogger Blog URL",
+          "description": "Your Blogger blog URL (e.g. https://myblog.blogspot.com or custom domain), or enter 'auto' to pick from your blogs interactively.",
+          "link": "https://www.blogger.com/"
+        }
+      ]
+    }
+  }
+}
